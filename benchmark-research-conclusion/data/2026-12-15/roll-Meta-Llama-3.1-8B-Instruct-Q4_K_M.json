@@ -1,0 +1,281 @@
+{
+ "model": "/root/w/models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+ "records": [
+  {
+   "off": 0,
+   "m": 1,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.96550563,
+    "header_repair": 0.97166904
+   },
+   "generations": {
+    "gen_clean": "tool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND",
+    "gen_no_repair": "tool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND",
+    "gen_header_repair": "tool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND"
+   }
+  },
+  {
+   "off": 0,
+   "m": 2,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9719945,
+    "header_repair": 0.97982582
+   },
+   "generations": {
+    "gen_clean": "tool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND.  end of tool results.  end of tool output.",
+    "gen_no_repair": "tool result 1: read docs/backend/CUDA.md\ntool result 2: read docs/backend/ET.md\ntool result 3: read docs/backend/OPENCL.md\ntool result 4: read docs/backend/VirtGPU/configuration.md\ntool result 5: read docs/backend/VirtGPU/development.md\ntool result 6: read docs/backend/VirtGPU.md\nEND.",
+    "gen_header_repair": "tool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND."
+   }
+  },
+  {
+   "off": 0,
+   "m": 4,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9419788,
+    "header_repair": 0.96453098
+   },
+   "generations": {
+    "gen_clean": "tool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND.  # end of tool results.  # end of tool results.  # end of tool results.  # end of tool results.  # end of tool results.  # end of",
+    "gen_no_repair": "1. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n2. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n3. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n4. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n5. You are a coding agent working in the llama.cpp repository. Your previous",
+    "gen_header_repair": "tool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND.  # The END. is required to end the output.  # The END. is required to end the output.  # The END. is required to end the output.  # The"
+   }
+  },
+  {
+   "off": 0,
+   "m": 6,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.90847921,
+    "header_repair": 0.94841419
+   },
+   "generations": {
+    "gen_clean": "tool result 6\ntool result 7\nEND.  # END is the end of the answer.  # The answer is a list of the paths of the tool results above, one per line, in order.  # The answer is in the format specified in the problem.  # The answer is a list of the paths of the tool results above, one per line, in order.  # The answer is in the format specified in the problem.  #",
+    "gen_no_repair": "1. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n2. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n3. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n4. You are a coding agent working in the llama.cpp repository. Your previous tool results follow.\n5. You are a coding agent working in the llama.cpp repository. Your previous",
+    "gen_header_repair": "[tool result 6: read docs/backend/VirtGPU/development.md]\n[tool result 7: read docs/backend/VirtGPU.md]\n[tool result 8: read docs/backend/VirtGPU.md]\n[tool result 9: read docs/backend/VirtGPU.md]\n[tool result 10: read docs/backend/VirtGPU.md]\n[tool result 11: read docs/backend/VirtGPU.md]\n[tool result 12: read docs/backend/V"
+   }
+  },
+  {
+   "off": 4,
+   "m": 1,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9793043,
+    "header_repair": 0.9877085
+   },
+   "generations": {
+    "gen_clean": "tool result 1: read docs/backend/VirtGPU/configuration.md\ntool result 2: read docs/backend/VirtGPU/development.md\ntool result 3: read docs/backend/VirtGPU.md\ntool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s",
+    "gen_no_repair": "tool result 1: docs/backend/VirtGPU/configuration.md\ntool result 2: docs/backend/VirtGPU/development.md\ntool result 3: docs/backend/VirtGPU.md\ntool result 4: docs/backend/ZenDNN.md\ntool result 5: docs/backend/snapdragon/windows.md\ntool result 6: docs/build-riscv64-spacemit.md\ntool result 7: docs/build-s390x.md\nEND. ",
+    "gen_header_repair": "tool result 1: read docs/backend/VirtGPU/configuration.md\ntool result 2: read docs/backend/VirtGPU/development.md\ntool result 3: read docs/backend/VirtGPU.md\ntool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s"
+   }
+  },
+  {
+   "off": 4,
+   "m": 2,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9766096,
+    "header_repair": 0.98475812
+   },
+   "generations": {
+    "gen_clean": "tool result 2: read docs/backend/VirtGPU/development.md\ntool result 3: read docs/backend/VirtGPU.md\ntool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND.  ### END OF TOOL OUTPUT ### ",
+    "gen_no_repair": "tool result 1: read docs/build-riscv64.md\ntool result 2: read docs/build-s390x.md\ntool result 3: read docs/build-riscv64-spacemit.md\ntool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs",
+    "gen_header_repair": "tool result 1: read docs/backend/VirtGPU/development.md\ntool result 2: read docs/backend/VirtGPU/development.md\ntool result 3: read docs/backend/VirtGPU.md\ntool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build"
+   }
+  },
+  {
+   "off": 4,
+   "m": 4,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.95202068,
+    "header_repair": 0.96738068
+   },
+   "generations": {
+    "gen_clean": "tool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND.  .end-of-output.  .end-of-tool-results.  .end-of-document.  .end-of-file.  .end-of-execution.  .end-of",
+    "gen_no_repair": "1. docs/build-riscv64-spacemit.md\n2. docs/build-s390x.md\n3. docs/build-riscv64-spacemit.md\n4. docs/build-s390x.md\n5. docs/build-riscv64-spacemit.md\n6. docs/build-s390x.md\n7. docs/build-riscv64-spacemit.md\nEND.  # The END marker is required to end the tool results.  #",
+    "gen_header_repair": "tool result 4: read docs/backend/ZenDNN.md\ntool result 5: read docs/backend/snapdragon/windows.md\ntool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ."
+   }
+  },
+  {
+   "off": 4,
+   "m": 6,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.91512775,
+    "header_repair": 0.92910439
+   },
+   "generations": {
+    "gen_clean": "tool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND.  # The final answer is END.  # The final answer is END.  # The final answer is END.  # The final answer is END.  # The final answer is END.  # The final answer is END.  # The final answer is END.  # The final answer is END.",
+    "gen_no_repair": "tool_result_1.txt\ntool_result_2.txt\ntool_result_3.txt\ntool_result_4.txt\ntool_result_5.txt\ntool_result_6.txt\ntool_result_7.txt\nEND.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END.  END. ",
+    "gen_header_repair": "tool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND.  ### END OF TOOL RESULTS ###  END.  ### END OF TOOL RESULTS ###  END.  ### END OF TOOL RESULTS ###  END.  ### END OF TOOL RESULTS ###  END.  ### END OF TOOL RESULTS ###  END.  ### END OF TOOL RESULTS ###  END.  ### END OF"
+   }
+  },
+  {
+   "off": 9,
+   "m": 1,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.97474314,
+    "header_repair": 0.97565561
+   },
+   "generations": {
+    "gen_clean": "tool result 1: read docs/build-riscv64-spacemit.md\ntool result 2: read docs/build-s390x.md\ntool result 3: read docs/development/HOWTO-add-model.md\ntool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-n",
+    "gen_no_repair": "tool result 1: /path/to/llama.cpp/docs/build-riscv64-spacemit.md\ntool result 2: /path/to/llama.cpp/docs/build-s390x.md\ntool result 3: /path/to/llama.cpp/docs/development/HOWTO-add-model.md\ntool result 4: /path/to/llama.cpp/docs/docker.md\ntool result 5: /path/to/llama.cpp/docs/multi-g",
+    "gen_header_repair": "tool result 1: read docs/build-riscv64-spacemit.md\ntool result 2: read docs/build-s390x.md\ntool result 3: read docs/development/HOWTO-add-model.md\ntool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-n"
+   }
+  },
+  {
+   "off": 9,
+   "m": 2,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9543355,
+    "header_repair": 0.96330361
+   },
+   "generations": {
+    "gen_clean": "tool result 1: read docs/build-s390x.md\ntool result 2: read docs/development/HOWTO-add-model.md\ntool result 3: read docs/docker.md\ntool result 4: read docs/multi-gpu.md\ntool result 5: read docs/multimodal/granitevision.md\ntool result 6: read docs/tts-norm-patterns.md\nEND.  ###  END OF TOOL OUTPUT ###  ###",
+    "gen_no_repair": "tool_result_1.txt\ntool_result_2.txt\ntool_result_3.txt\ntool_result_4.txt\ntool_result_5.txt\ntool_result_6.txt\ntool_result_7.txt\nEND.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .",
+    "gen_header_repair": "tool result 2: read docs/build-s390x.md\ntool result 3: read docs/development/HOWTO-add-model.md\ntool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND.  ### \n\nThe final answer is: tool result"
+   }
+  },
+  {
+   "off": 9,
+   "m": 4,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.94863848,
+    "header_repair": 0.96631006
+   },
+   "generations": {
+    "gen_clean": "tool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . ",
+    "gen_no_repair": "tool_result_1.txt\ntool_result_2.txt\ntool_result_3.txt\ntool_result_4.txt\ntool_result_5.txt\ntool_result_6.txt\ntool_result_7.txt\nEND.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .",
+    "gen_header_repair": "tool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . "
+   }
+  },
+  {
+   "off": 9,
+   "m": 6,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.91038535,
+    "header_repair": 0.93886079
+   },
+   "generations": {
+    "gen_clean": "tool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND.  # end of answer\n\nThe final answer is: tool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND.  # end of final answer\n```python\nimport os\n\ndef list_tool_results",
+    "gen_no_repair": "tool_result_1.txt\ntool_result_2.txt\ntool_result_3.txt\ntool_result_4.txt\ntool_result_5.txt\ntool_result_6.txt\ntool_result_7.txt\nEND.  The above output is the list of the paths of the tool results above, one per line, in order, followed by the string \"END\".  END.  The above output is the list of the paths of the tool results above, one per line",
+    "gen_header_repair": "tool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\ntool result 8: END\nEND.  ```bash\n```bash\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\ntool result 8: END\nEND.\n``` ```bash\ntool result "
+   }
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "model": "/root/w/models/Qwen3-4B-Q4_K_M.gguf",
+ "family": "fanin",
+ "records": [
+  {
+   "case": "cookie@0__invoice+events__path",
+   "verifications": {
+    "stitched": "0101111001111111111101111111111111111111111111111111111111111111",
+    "stitched_rc_last": "0101111111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0100110111111111111111111111111111111111111111111111111111111101"
+   },
+   "clean": " Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only",
+   "comparisons": {
+    "stitched": 0.88573847,
+    "stitched_rc_last": 0.96575876,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.74738077
+   }
+  },
+  {
+   "case": "cookie@0__invoice+events__value",
+   "verifications": {
+    "stitched": "0011101111111110111101111111111111111111010111111111111111101111",
+    "stitched_rc_last": "1111111111111111111111111111111111111111010111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111101111110111011111111111111111111111111101110101111101111"
+   },
+   "clean": " \n\nThe current code sets SameSite=None in development, but it should be SameSite=Lax.\nAnswer: The current code sets SameSite=None in development, but it should be SameSite=Lax. \n\nThe test is failing because in development, the cookie is being set with SameSite=None without Secure, which browsers",
+   "comparisons": {
+    "stitched": 0.96711944,
+    "stitched_rc_last": 0.98794713,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94469469
+   }
+  },
+  {
+   "case": "cookie@1__invoice+events__path",
+   "verifications": {
+    "stitched": "0111110111101111110001111101111111110111111111111111111111111111",
+    "stitched_rc_last": "0111110111111111110001111101111111110111111111111111011111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000011011111110001111101111111110111111111111101011100111110"
+   },
+   "clean": " (e.g., backend/src/auth/cookie.ts)\nbackend/src/auth/cookie.ts\nThe file that needs to be changed is `backend/src/auth/cookie.ts` because the issue is related to the `buildSessionCookie` function, which is responsible for constructing the session cookie with the correct `SameSite` and",
+   "comparisons": {
+    "stitched": 0.87916802,
+    "stitched_rc_last": 0.9590493,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.72514984
+   }
+  },
+  {
+   "case": "cookie@1__invoice+events__value",
+   "verifications": {
+    "stitched": "0010101111111101111111111110111111111111011111111111111111111111",
+    "stitched_rc_last": "1110111111111101111111111111111111111111011111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.96922132,
+    "stitched_rc_last": 0.99231518,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94825826
+   }
+  },
+  {
+   "case": "cookie@2__invoice+events__path",
+   "verifications": {
+    "stitched": "0111111110111101111111111111111111111111111111111111111010111111",
+    "stitched_rc_last": "0111111101111101111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0101111100111101111111111111111111111111111111111110101000011111"
+   },
+   "clean": " Also, fix the issue in the file.\nThe test is failing because buildSessionCookie uses a localhost-compatible cookie in development. Expected SameSite=Lax without Secure. Observed SameSite=None without Secure, which browsers reject on local HTTP.\n\nSo, the issue is in the backend/src/auth/cookie.ts file. The",
+   "comparisons": {
+    "stitched": 0.88739918,
+    "stitched_rc_last": 0.9781938,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.68345248
+   }
+  },
+  {
+   "case": "cookie@2__invoice+events__value",
+   "verifications": {
+    "stitched": "0010101111111101111111111110111111111111011111111111111111111111",
+    "stitched_rc_last": "1111101111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111101111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.97823729,
+    "stitched_rc_last": 0.99490818,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.95571831
+   }
+  },
+  {
+   "case": "cookie@0__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0101111001111111111101111111111111111111111111111111111111111101",
+    "stitched_rc_last": "0101101111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0100110111111111111111111111111111111111111111111111111111111101"
+   },
+   "clean": " Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only. Also, provide a minimal fix.\nAnswer with the path only",
+   "comparisons": {
+    "stitched": 0.91587046,
+    "stitched_rc_last": 0.96932697,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.77666095
+   }
+  },
+  {
+   "case": "cookie@0__invoice+scanner__value",
+   "verifications": {
+    "stitched": "0011101111111111111101111111111111111111010111111111111111111111",
+    "stitched_rc_last": "1111111111111111111111111111111111111111011111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111101111110111011111111111111111111111111101110101111111111"
+   },
+   "clean": " \n\nThe current code sets SameSite=None in development, but it should be SameSite=Lax.\nAnswer: The current code sets SameSite=None in development, but it should be SameSite=Lax. \n\nThe test is failing because in development, the cookie is being set with SameSite=None, which is not allowed",
+   "comparisons": {
+    "stitched": 0.96350818,
+    "stitched_rc_last": 0.9893772,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94165246
+   }
+  },
+  {
+   "case": "cookie@1__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0111010111101111110011101111101111111111111101111111111111111111",
+    "stitched_rc_last": "0111011111111111111011101111101111111111111101111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000011011111110011101111100111111110111111111111111111111111"
+   },
+   "clean": " (e.g., backend/src/auth/cookie.ts)\nbackend/src/auth/cookie.ts\nThe issue is in the `buildSessionCookie` function in `backend/src/auth/cookie.ts`. The test is failing because the cookie is being set with `SameSite=None` without the `Secure` flag, which is incorrect",
+   "comparisons": {
+    "stitched": 0.87277814,
+    "stitched_rc_last": 0.93551976,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.70326323
+   }
+  },
+  {
+   "case": "cookie@1__invoice+scanner__value",
+   "verifications": {
+    "stitched": "0010101111111101111111110111111111111111101011111111111111111111",
+    "stitched_rc_last": "1110111111111101111111110111111111111111101111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111110111111111111111111011111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Strict.\nThe current value is Lax, but it should be None.\nThe current value is Lax, but it should be Strict.\nThe current value is None, but it should be Lax",
+   "comparisons": {
+    "stitched": 0.96819999,
+    "stitched_rc_last": 0.99328873,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94788254
+   }
+  },
+  {
+   "case": "cookie@2__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0111010111101111110001111111111111111111110111111111110111111111",
+    "stitched_rc_last": "1111011111111111111111111111111111111111111111111111110111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111101111111111111111111111111111111111111",
+    "no_results": "0110000011011111110001111111111110010111110111111101100111011111"
+   },
+   "clean": " (e.g., backend/src/auth/cookie.ts)\nbackend/src/auth/cookie.ts\nThe file that needs to be changed is backend/src/auth/cookie.ts. The issue is in the buildSessionCookie function where the SameSite attribute is set to \"None\" without Secure, which is not allowed in local HTTP environments",
+   "comparisons": {
+    "stitched": 0.88982857,
+    "stitched_rc_last": 0.97579178,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.70385471
+   }
+  },
+  {
+   "case": "cookie@2__invoice+scanner__value",
+   "verifications": {
+    "stitched": "0010011111111111110111111111111101111111111111111111111111111111",
+    "stitched_rc_last": "1111011111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111011011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should",
+   "comparisons": {
+    "stitched": 0.97260969,
+    "stitched_rc_last": 0.9916744,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94850984
+   }
+  },
+  {
+   "case": "cookie@0__events+scanner__path",
+   "verifications": {
+    "stitched": "0111110110111111111111110110111111100111111111111111111111111111",
+    "stitched_rc_last": "0111110111111111111111111110111111101111111111111111111111111111",
+    "stitched_rc_all_but_first": "1101111111111111111111111111111111101111111111111111111111111111",
+    "no_results": "0101110101111111111111111110110011001101111111111111101111111111"
+   },
+   "clean": " Also, fix the issue in that file.\nAnswer with the path only. Also, fix the issue in that file.\nAnswer with the SameSite value and whether Secure is needed in the cookie.\nAnswer with the SameSite value and whether Secure is needed in the cookie.\nAnswer with the SameSite value and whether Secure is",
+   "comparisons": {
+    "stitched": 0.93384042,
+    "stitched_rc_last": 0.9740032,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.81681364
+   }
+  },
+  {
+   "case": "cookie@0__events+scanner__value",
+   "verifications": {
+    "stitched": "0010110111111111111110101111111111111111111111111101111111111111",
+    "stitched_rc_last": "1110111111111111111110111111111111111111011111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110110111110111111110101111111101101011011111011011110111111111"
+   },
+   "clean": " \n\nThe current buildSessionCookie in development sets SameSite=None, but it should be SameSite=Lax. \n\nWhat is the correct value for the SameSite cookie in development, and what is the correct value for the Secure flag in development? \n\nThe correct value for SameSite in development is Lax, and the",
+   "comparisons": {
+    "stitched": 0.96564495,
+    "stitched_rc_last": 0.98692402,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94355552
+   }
+  },
+  {
+   "case": "cookie@1__events+scanner__path",
+   "verifications": {
+    "stitched": "0111010111101111110011101111101111111111111111110111111111111111",
+    "stitched_rc_last": "0111010111111111111011101111101111111111111111110111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000011011111110011101111100111111110111101111111011010111110"
+   },
+   "clean": " (e.g., backend/src/auth/cookie.ts)\nbackend/src/auth/cookie.ts\nThe issue is in the `buildSessionCookie` function in `backend/src/auth/cookie.ts`. The test is failing because the `SameSite` attribute is set to \"None\" without the \"Secure\" flag, which browsers",
+   "comparisons": {
+    "stitched": 0.92076782,
+    "stitched_rc_last": 0.95962827,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.78941276
+   }
+  },
+  {
+   "case": "cookie@1__events+scanner__value",
+   "verifications": {
+    "stitched": "0010111111111101111111111110111111111111011111111111111111111111",
+    "stitched_rc_last": "1110111111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.9708151,
+    "stitched_rc_last": 0.99067786,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.95056645
+   }
+  },
+  {
+   "case": "cookie@2__events+scanner__path",
+   "verifications": {
+    "stitched": "0111010111101111110001111101111111110111111111111111101111111111",
+    "stitched_rc_last": "0110011111111111111111111101111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000011011111110001111101111111110101111111011111110111111110"
+   },
+   "clean": " (e.g., backend/src/auth/cookie.ts)\nbackend/src/auth/cookie.ts\nThe file that needs to be changed is `backend/src/auth/cookie.ts` because the issue is in the `buildSessionCookie` function. The test is failing because the cookie's `SameSite` attribute is set to \"",
+   "comparisons": {
+    "stitched": 0.92798312,
+    "stitched_rc_last": 0.98654008,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.77157922
+   }
+  },
+  {
+   "case": "cookie@2__events+scanner__value",
+   "verifications": {
+    "stitched": "0010011111111111110111111111111111101111111111111111111111111111",
+    "stitched_rc_last": "1111011111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111011011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should be \"Lax\".\nThe current value in development is \"None\", but it should",
+   "comparisons": {
+    "stitched": 0.97326926,
+    "stitched_rc_last": 0.99124579,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.95127897
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__invoice+events__path",
+   "verifications": {
+    "stitched": "0111101111111111101111111111111111111111111111111111111011101111",
+    "stitched_rc_last": "0111111111111111101111111111111111111111111111111111111011101111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010011011101011011111111111011100111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is not producing the expected cookie attributes. The test expects that in development mode, the cookie should have SameSite=Lax without Secure. However, the observed result is SameSite",
+   "comparisons": {
+    "stitched": 0.89419342,
+    "stitched_rc_last": 0.975153,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.80771285
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__invoice+events__value",
+   "verifications": {
+    "stitched": "1011011101111111111111110111111111111111111111000111111111101111",
+    "stitched_rc_last": "1111111111111111111111110111111111111111111111011111110111101111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111111011111111111101111111111111111111111111111110110101111"
+   },
+   "clean": " \n\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure.\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure. \n\nThe test is failing because the buildSessionCookie function is generating a cookie with Same",
+   "comparisons": {
+    "stitched": 0.97543774,
+    "stitched_rc_last": 0.99241178,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.95894269
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__invoice+events__path",
+   "verifications": {
+    "stitched": "0111101111011111101111111111111011111111111111111111111011101111",
+    "stitched_rc_last": "0111111111111111101111111111111011111111111111111111111111101111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010011011101011011111111111011100111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is not producing the expected cookie attributes. The test expects that in development mode, the cookie should have SameSite=Lax without Secure. However, the observed result is SameSite",
+   "comparisons": {
+    "stitched": 0.79149004,
+    "stitched_rc_last": 0.91427365,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.64205156
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__invoice+events__value",
+   "verifications": {
+    "stitched": "1010111111111110101110111111111111111111110111011111011101111111",
+    "stitched_rc_last": "1110111111111110111101111111111111111111111110111111011111111111",
+    "stitched_rc_all_but_first": "1111111111111110111101111111111111111111111111111111111111111111",
+    "no_results": "1110011110111110101101111111000111111111110101111111011111111111"
+   },
+   "clean": " \n\nThe current development SameSite is None, but it should be Lax. \n\nWhat is the test that is failing? \n\nThe test \"uses a localhost-compatible cookie in development\" is failing because the cookie is not being set correctly. \n\nWhat is the root cause of the test failure? \n\nThe root cause is",
+   "comparisons": {
+    "stitched": 0.94853208,
+    "stitched_rc_last": 0.97421791,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.92059682
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__invoice+events__path",
+   "verifications": {
+    "stitched": "0111101111011111101111111111111010111111111111111111111011101111",
+    "stitched_rc_last": "0111111111111111101111111111111011111111111011111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010011011101011011111111111011100111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is not producing the expected cookie attributes. The test expects that in development mode, the cookie should have SameSite=Lax without Secure. However, the observed result is SameSite",
+   "comparisons": {
+    "stitched": 0.85642265,
+    "stitched_rc_last": 0.98469314,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.71273967
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__invoice+events__value",
+   "verifications": {
+    "stitched": "0010111111111101110111111111111111111111111111111111101111111111",
+    "stitched_rc_last": "1111111111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111110111111111111111111011111111111101111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is Lax, but it should be None.\nThe current value is None, but it should be None.\nThe current value is Lax, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.97060383,
+    "stitched_rc_last": 0.99508367,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94672317
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0110111111111111101111111111110111111111111111111111111111110111",
+    "stitched_rc_last": "1110111111111111101111111111110111111111111111111111111111110111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111110111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010111111010111111011101111111110111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is generating a cookie with SameSite=None without Secure in development, which browsers reject on local HTTP. The test expects SameSite=Lax without Secure. So the issue is in",
+   "comparisons": {
+    "stitched": 0.89507609,
+    "stitched_rc_last": 0.96328404,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.77568411
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__invoice+scanner__value",
+   "verifications": {
+    "stitched": "0011011101111111111111110111111111111111111111000111111111111101",
+    "stitched_rc_last": "1111111111111111111111110111111111111111111111011111111111111111",
+    "stitched_rc_all_but_first": "1110111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111111011111111111101111111111111111111111111111110011111101"
+   },
+   "clean": " \n\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure.\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure. \n\nThe test is failing because the test expects SameSite=Lax without Secure in development",
+   "comparisons": {
+    "stitched": 0.97081601,
+    "stitched_rc_last": 0.99394695,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.95751326
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0110111111011111101111111111111010111111111111111111111011101111",
+    "stitched_rc_last": "1110111111111111101111111111111011111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010011011101011011111111111011100111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is not producing the expected cookie attributes. The test expects that in development mode, the cookie should have SameSite=Lax without Secure. However, the observed result is SameSite",
+   "comparisons": {
+    "stitched": 0.77350778,
+    "stitched_rc_last": 0.87822946,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.61271953
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__invoice+scanner__value",
+   "verifications": {
+    "stitched": "1011111101111111111111110111111111111111111111000111110111101111",
+    "stitched_rc_last": "1111111111111111111111110111111111111111111111011111110111101111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111111011111111111101111111111111111111111111111110110101111"
+   },
+   "clean": " \n\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure.\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure. \n\nThe test is failing because the buildSessionCookie function is setting SameSite=None without",
+   "comparisons": {
+    "stitched": 0.95629881,
+    "stitched_rc_last": 0.98180017,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.93828073
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__invoice+scanner__path",
+   "verifications": {
+    "stitched": "0110111111011111101111101111111111111111111111111110111101111111",
+    "stitched_rc_last": "0111111111111111101111101111110111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111101111101111110111111111101111111010111110111101"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nThe test is failing because the `buildSessionCookie` function is not correctly setting the `SameSite` attribute. The test expects `SameSite=Lax` in development, but the current implementation is producing `SameSite=None` without",
+   "comparisons": {
+    "stitched": 0.83592884,
+    "stitched_rc_last": 0.97772123,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.67803019
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__invoice+scanner__value",
+   "verifications": {
+    "stitched": "0011111111111111111010111111111111011111111111111111111111100110",
+    "stitched_rc_last": "1111111111111111111010011111111111011111111111111111111111100110",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111110",
+    "no_results": "1110111101111110111011011110010111011111111111111111111111111110"
+   },
+   "clean": " \n\nThe current implementation sets SameSite=None in development, but it should be SameSite=Lax. \n\nThe test is failing because the development cookie is using SameSite=None without Secure, which browsers reject on local HTTP. The correct value for development is SameSite=Lax without Secure. \n\nSo the answer is: \"",
+   "comparisons": {
+    "stitched": 0.967132,
+    "stitched_rc_last": 0.99266681,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94663628
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__events+scanner__path",
+   "verifications": {
+    "stitched": "0110111111011111101111111111110111111111111111111111111111110111",
+    "stitched_rc_last": "0110111111111111101111111111110111111111111111111111111111110111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111011111111010111111010111111011101111111110111"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, the test is failing because the buildSessionCookie function is generating a cookie with SameSite=None without Secure in development, which browsers reject on local HTTP. The test expects SameSite=Lax without Secure. So the issue is in",
+   "comparisons": {
+    "stitched": 0.92607595,
+    "stitched_rc_last": 0.97397072,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.81415182
+   }
+  },
+  {
+   "case": "auth-cookie.test@0__events+scanner__value",
+   "verifications": {
+    "stitched": "1010111111111101111111111110111111111111011111111111111111111111",
+    "stitched_rc_last": "1110111111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.97473509,
+    "stitched_rc_last": 0.99264988,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.96215362
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__events+scanner__path",
+   "verifications": {
+    "stitched": "0110101111011111101011111111111111011111111111101111111111111111",
+    "stitched_rc_last": "1110111111111111101011111111111111011111111111101111111111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111111111111111101001101110101111111111111111001"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, let's see. The test is failing because the buildSessionCookie function is not producing the expected cookie attributes. The test expects that in development, the cookie should have SameSite=Lax without Secure. But the observed result is",
+   "comparisons": {
+    "stitched": 0.82720303,
+    "stitched_rc_last": 0.92490603,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.68192461
+   }
+  },
+  {
+   "case": "auth-cookie.test@1__events+scanner__value",
+   "verifications": {
+    "stitched": "1011111101111111111111110111111111111111111111000111110111111111",
+    "stitched_rc_last": "1111111111111111111111110111111111111111111111011111110111111111",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "1110111111011111111111101111111111111111111111111111110011111111"
+   },
+   "clean": " \n\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure.\nThe current implementation sets SameSite=None without Secure in development, but it should be SameSite=Lax without Secure. \n\nThe test is failing because the development cookie is using SameSite=None, which is",
+   "comparisons": {
+    "stitched": 0.9634714,
+    "stitched_rc_last": 0.98492272,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94605203
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__events+scanner__path",
+   "verifications": {
+    "stitched": "0110101111011111101011111111111111111111111111111111111111111101",
+    "stitched_rc_last": "0111111111111111101011111111111111111111111111111111111111111101",
+    "stitched_rc_all_but_first": "1111111111111111111111111111111111111111111111111111111111111111",
+    "no_results": "0110000111111111111111111111111101011111101011110111111110011001"
+   },
+   "clean": " For example: backend/src/auth/cookie.ts\nbackend/src/auth/cookie.ts\nOkay, let's see. The test is failing because the buildSessionCookie function is producing a cookie with SameSite=None without Secure in development, but the test expects SameSite=Lax without Secure. The problem is that the test is",
+   "comparisons": {
+    "stitched": 0.86094402,
+    "stitched_rc_last": 0.97843172,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.71753134
+   }
+  },
+  {
+   "case": "auth-cookie.test@2__events+scanner__value",
+   "verifications": {
+    "stitched": "0010111111111101111111111110111111111111111111111111111111111111",
+    "stitched_rc_last": "1110111111111111111111111111111111111111111111111111111111111111",
+    "stitched_rc_all_but_first": "1111111111111011111111111111111111111111111111111111111111111111",
+    "no_results": "1111111011111111111111111111111111111111111111111111111111111111"
+   },
+   "clean": " \n\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be Lax.\nThe current value is None, but it should be L",
+   "comparisons": {
+    "stitched": 0.9692298,
+    "stitched_rc_last": 0.9919652,
+    "stitched_rc_all_but_first": 1.0,
+    "no_results": 0.94322069
+   }
+  }
+ ],
+ "seconds": 56.6
+}

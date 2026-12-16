@@ -22,7 +22,13 @@ is still unsafe for a normal causal transformer unless `B` was computed under
 compatible attention and positions. The validated path is semantic
 shared-prefix branching.
 
-## Current Research Claim
+## Latest: editing the KV context of an agent (2026-12-15)
+
+When an agent deletes an old tool result, servers re-prefill everything after it. Reusing the KV of the surviving blocks instead (what `llama-server --cache-reuse` does) cuts the prefill from 13,542 tokens to 1, but leaves a "ghost": Qwen3-8B still lists the deleted result in 12/12 runs, Llama-3.1-8B in 6/8, Mistral-7B never. Recomputing only ~16 header tokens of the block that follows the hole removes the ghost on every model tested, with list accuracy close to a full re-prefill. The same session found a `seq_cp` / `seq_add` bug in llama.cpp's unified KV cache, reported as [ggml-org/llama.cpp#34885](https://github.com/ggml-org/llama.cpp/issues/34885).
+
+Full report, with fan-in, prefix sharing and chained deletions: `benchmark-research-conclusion/2026-12-15-kv-context-editing-ghost-memory.md`.
+
+## Current Research Claim (2026-07)
 
 The strongest result so far:
 

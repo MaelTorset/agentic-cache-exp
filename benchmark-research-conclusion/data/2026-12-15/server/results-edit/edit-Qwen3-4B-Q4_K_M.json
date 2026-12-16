@@ -1,0 +1,367 @@
+{
+ "docs": [
+  "docs/android.md",
+  "docs/backend/AOCL.md",
+  "docs/backend/CUDA-FEDORA.md",
+  "docs/backend/ET.md",
+  "docs/backend/OPENCL.md",
+  "docs/backend/VirtGPU/configuration.md",
+  "docs/backend/VirtGPU/development.md",
+  "docs/backend/VirtGPU.md"
+ ],
+ "reuse": 256,
+ "runs": [
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 2481.584,
+   "cache_n": 1635,
+   "wall_s": 3.206,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe other tool results (0, 2, 3, 4, 5, 6, 7) have been cleared or",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 2480.18,
+   "cache_n": 1635,
+   "wall_s": 3.204,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe other tool results (0, 2, 3, 4, 5, 6, 7) have been cleared or",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 2481.027,
+   "cache_n": 1635,
+   "wall_s": 3.205,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe other tool results (0, 2, 3, 4, 5, 6, 7) have been cleared or",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 2481.604,
+   "cache_n": 1635,
+   "wall_s": 3.205,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe other tool results (0, 2, 3, 4, 5, 6, 7) have been cleared or",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1053.453,
+   "cache_n": 8399,
+   "wall_s": 1.751,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is provided as a list of the non-cleared tool results, each on a new line, followed by \"END\". The cleared tool",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1053.701,
+   "cache_n": 8399,
+   "wall_s": 1.751,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is provided as a list of the non-cleared tool results, each on a new line, followed by \"END\". The cleared tool",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1054.047,
+   "cache_n": 8399,
+   "wall_s": 1.751,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is provided as a list of the non-cleared tool results, each on a new line, followed by \"END\". The cleared tool",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1053.967,
+   "cache_n": 8399,
+   "wall_s": 1.749,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is provided as a list of the non-cleared tool results, each on a new line, followed by \"END\". The cleared tool",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 371.714,
+   "cache_n": 13901,
+   "wall_s": 1.099,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND\nThe answer is the list of the remaining tool results, each on a new line, followed by \"END\".\nAnswer:\ndocs/android.md\ndocs/backend/A",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 372.164,
+   "cache_n": 13901,
+   "wall_s": 1.1,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND\nThe answer is the list of the remaining tool results, each on a new line, followed by \"END\".\nAnswer:\ndocs/android.md\ndocs/backend/A",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 373.401,
+   "cache_n": 13901,
+   "wall_s": 1.103,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND\nThe answer is the list of the remaining tool results, each on a new line, followed by \"END\".\nAnswer:\ndocs/android.md\ndocs/backend/A",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 373.704,
+   "cache_n": 13901,
+   "wall_s": 1.102,
+   "text": "The tool results that are still present (not cleared) are as follows:\n\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND\nThe answer is the list of the remaining tool results, each on a new line, followed by \"END\".\nAnswer:\ndocs/android.md\ndocs/backend/A",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 1610.274,
+   "cache_n": 1635,
+   "wall_s": 2.272,
+   "text": "The tool results that are still present (not cleared) are:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\nThe answer is:\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 1609.246,
+   "cache_n": 1635,
+   "wall_s": 2.272,
+   "text": "The tool results that are still present (not cleared) are:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\nThe answer is:\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 1609.171,
+   "cache_n": 1635,
+   "wall_s": 2.274,
+   "text": "The tool results that are still present (not cleared) are:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\nThe answer is:\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 1609.21,
+   "cache_n": 1635,
+   "wall_s": 2.272,
+   "text": "The tool results that are still present (not cleared) are:\n\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\nThe answer is:\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND\n\nThe answer is",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  }
+ ]
+}

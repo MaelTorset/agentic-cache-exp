@@ -1,0 +1,258 @@
+{
+ "model": "/root/w/models/Qwen3-8B-Q4_K_M.gguf",
+ "records": [
+  {
+   "off": 0,
+   "m": 1,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.98262006,
+    "header_repair": 0.99051293
+   },
+   "generations": {
+    "gen_clean": "tool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through each of the tool results and list their paths. \n\nFirst, the user provided seven tool results, each corresponding to a different markdown file in the llama.cpp repository. The paths are specified as tool_result_1 up to tool_result_7. \n\nI need to",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through the user's question and the provided tool results to figure out what they need. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to check each",
+    "gen_header_repair": "tool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through the user's question and the provided tool results. The user wants a list of the paths to the tool results, each on a separate line, in order, followed by \"END\". \n\nFirst, I need to check each tool result's path. The user mentioned"
+   }
+  },
+  {
+   "off": 0,
+   "m": 2,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.97065866,
+    "header_repair": 0.97268079
+   },
+   "generations": {
+    "gen_clean": "tool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through the user's question and the provided tool results to figure out what they need. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to check the tool results. The user provided seven tool results,",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user has provided several tool results, each corresponding to different documentation files in the llama.cpp repository. They want me to list the paths of these tool results, one per line, in order, followed by",
+    "gen_header_repair": "tool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user has provided several tool results, each corresponding to different documentation files in the llama.cpp repository. They want me to list the paths of these tool results in order, one per line, followed by \"END\".\n\nFirst, I need to check the order"
+   }
+  },
+  {
+   "off": 0,
+   "m": 4,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.96138042,
+    "header_repair": 0.97645555
+   },
+   "generations": {
+    "gen_clean": "tool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\n\nOkay, let me go through the user's question and the provided tool results to figure out what they need. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to check the tool results. The user provided four tool results, each with a specific path. The first tool result",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to recall what the tool results are. From the initial",
+    "gen_header_repair": "tool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND\nOkay, let me try to figure out how to approach this. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst"
+   }
+  },
+  {
+   "off": 0,
+   "m": 6,
+   "paths": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.93573479,
+    "header_repair": 0.97407249
+   },
+   "generations": {
+    "gen_clean": "tool_result_6\ntool_result_7\nEND\n\nOkay, let me go through the user's question and the provided tool results. The user is asking to list the paths of the tool results above, one per line, in order, followed by \"END\". \n\nFirst, I need to identify which tool results are referenced. The user mentioned \"the tool results above,\" which in this context refers to the two results they provided: tool_result_6 and tool_result_",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user is asking me to list the paths of the tool results provided above, one per line, in order, followed by \"END\". \n\nFirst, I need to check how many tool results there are",
+    "gen_header_repair": "tool result 6: read docs/backend/VirtGPU/development.md\ntool result 7: read docs/backend/VirtGPU.md\nEND\nOkay, let me try to figure out how to approach this. The user is asking me to list the paths of the tool results provided, one per line, in order, followed by \"END\". \n\nFirst, I need to look back at the history of the tool results. From the given information, there are several tool results"
+   }
+  },
+  {
+   "off": 4,
+   "m": 1,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.97911154,
+    "header_repair": 0.98718311
+   },
+   "generations": {
+    "gen_clean": "tool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through each of the tool results and list their paths. \n\nFirst, the user provided several tool results, each corresponding to a different document in the llama.cpp repository. The first result is about the GGML-VirtGPU backend configuration, so the path would be docs/backend",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to recall what each tool_result represents. The user provided",
+    "gen_header_repair": "tool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, each on a separate line, in the order they were given, followed by \"END\". \n\nFirst, I need to check the history of the tool results."
+   }
+  },
+  {
+   "off": 4,
+   "m": 2,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.9778539,
+    "header_repair": 0.98435208
+   },
+   "generations": {
+    "gen_clean": "tool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through the user's question and the provided tool results to figure out what they need. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to check each tool result's content to identify the paths mentioned.",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to recall what each tool_result represents. From the initial",
+    "gen_header_repair": "tool_result_2\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user is asking to list the paths of the tool results provided, one per line, in order, followed by \"END\". \n\nFirst, I need to check the history of tool results. The user provided several tool results, each with a specific number. Let me count them"
+   }
+  },
+  {
+   "off": 4,
+   "m": 4,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.95278638,
+    "header_repair": 0.96041041
+   },
+   "generations": {
+    "gen_clean": "Okay, let me see. The user wants me to list the paths of the tool results provided, each on a separate line, in the order they were given, followed by \"END\". \n\nFirst, I need to recall the tool results mentioned. The user provided four tool results, numbered 4 through 7. Each of these corresponds to a specific file or document they read. \n\nStarting with tool result 4, the path was \"docs/backend/ZenDNN.md",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, each on a separate line, in order, followed by \"END\". \n\nFirst, I need to check the history of tool results.",
+    "gen_header_repair": "tool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user is asking to list the paths of the tool results provided above, one per line, in order, followed by \"END\". \n\nFirst, I need to check the history of tool results. The user provided several tool results, each labeled with a number from 4 to 7. Each of"
+   }
+  },
+  {
+   "off": 4,
+   "m": 6,
+   "paths": [
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md",
+    "docs/backend/ZenDNN.md",
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.94642871,
+    "header_repair": 0.96521729
+   },
+   "generations": {
+    "gen_clean": "tool_result_6\ntool_result_7\nEND\n\nOkay, let me process the user's question. They want me to list the paths of the tool results mentioned above, one per line in order, followed by \"END\". \n\nFirst, I need to recall the tool results provided. The user mentioned two tool results: \n\n1. tool result 6: read docs/build-riscv64-spacemit.md\n2. tool result 7: read docs",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided above, one per line, in order, followed by \"END\". \n\nFirst, I need to check how many tool results there are.",
+    "gen_header_repair": "tool result 6: read docs/build-riscv64-spacemit.md\ntool result 7: read docs/build-s390x.md\nEND\n\nOkay, let me go through the steps to answer this question. The user wants me to list the paths of the tool results provided, one per line, in order, followed by \"END\". \n\nFirst, I need to check the given tool results. The user has provided several tool results, each with"
+   }
+  },
+  {
+   "off": 9,
+   "m": 2,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.97430019,
+    "header_repair": 0.98453466
+   },
+   "generations": {
+    "gen_clean": "tool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me go through the user's question and the provided tool results to figure out what they need. The user asked to list the paths of the tool results above, one per line, in order, then write END. \n\nFirst, I need to check each tool result's path. The user provided six tool",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, each on a separate line, in the order they were given, followed by \"END\". \n\nFirst, I need to check the history",
+    "gen_header_repair": "tool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, each on a separate line, in the order they were given, followed by \"END\". \n\nFirst, I need to check the history of tool results. The user provided several tool results"
+   }
+  },
+  {
+   "off": 9,
+   "m": 4,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.94507396,
+    "header_repair": 0.94187037
+   },
+   "generations": {
+    "gen_clean": "tool result 4\ntool result 5\ntool result 6\ntool result 7\nEND\nOkay, let me try to figure out how to approach this. The user has provided several tool results, each corresponding to different documentation files in the llama.cpp repository. They want me to list the paths of these tool results, one per line, in order, followed by \"END\".\n\nFirst, I need to check each tool result's content to determine the correct path.",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results from the previous interactions, each on a separate line, in order, followed by \"END\". \n\nFirst, I need to recall what each tool",
+    "gen_header_repair": "tool result 4: read docs/docker.md\ntool result 5: read docs/multi-gpu.md\ntool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, one per line, in order, followed by \"END\"."
+   }
+  },
+  {
+   "off": 9,
+   "m": 6,
+   "paths": [
+    "docs/backend/snapdragon/windows.md",
+    "docs/build-riscv64-spacemit.md",
+    "docs/build-s390x.md",
+    "docs/development/HOWTO-add-model.md",
+    "docs/docker.md",
+    "docs/multi-gpu.md",
+    "docs/multimodal/granitevision.md",
+    "docs/tts-norm-patterns.md"
+   ],
+   "comparisons": {
+    "no_repair": 0.92203052,
+    "header_repair": 0.87316628
+   },
+   "generations": {
+    "gen_clean": "tool_result_6\ntool_result_7\nEND\n\nOkay, let me try to figure out how to approach this. The user is asking to list the paths of the tool results provided, one per line in order, followed by \"END\". \n\nFirst, I need to recall what the tool results were. From the given context, there were two tool results. The first one was from reading \"docs/multimodal/granitevision.md\" and the second from",
+    "gen_no_repair": "tool_result_0\ntool_result_1\ntool_result_2\ntool_result_3\ntool_result_4\ntool_result_5\ntool_result_6\ntool_result_7\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results from the previous interactions, each on a separate line, in order, followed by \"END\". \n\nFirst, I need to recall what the tool",
+    "gen_header_repair": "tool result 6: read docs/multimodal/granitevision.md\ntool result 7: read docs/tts-norm-patterns.md\nEND\nOkay, let me try to figure out how to approach this. The user wants me to list the paths of the tool results provided, one per line, in order, followed by \"END\". \n\nFirst, I need to check the given tool results. The user provided several tool results, each with a number"
+   }
+  }
+ ]
+}

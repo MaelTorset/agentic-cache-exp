@@ -201,6 +201,7 @@ struct Args {
     int32_t n_threads = 10;
     int32_t n_gpu_layers = 0;
     int32_t n_seq_max = 8;
+    bool kv_unified = false;
     bool dump_attention = false;
 };
 
@@ -348,6 +349,8 @@ static Args parse_args(int argc, char ** argv) {
             args.n_ctx = std::atoi(argv[++i]);
         } else if (std::strcmp(argv[i], "--batch") == 0 && i + 1 < argc) {
             args.n_batch = std::atoi(argv[++i]);
+        } else if (std::strcmp(argv[i], "--kv-unified") == 0) {
+            args.kv_unified = true;
         } else if (std::strcmp(argv[i], "--seqs") == 0 && i + 1 < argc) {
             args.n_seq_max = std::atoi(argv[++i]);
         } else if (std::strcmp(argv[i], "--ngl") == 0 && i + 1 < argc) {
@@ -573,6 +576,12 @@ struct Generation {
     bool stopped_eog = false;
     std::string text;
     double latency_ms = 0.0;
+    std::vector<llama_token> ids;
+};
+
+struct Verification {
+    std::string label;
+    std::string matches;  // one char per position: '1' when the seq's argmax equals the reference token
 };
 
 static Comparison compare_logits(const std::string & label, const LogitSnapshot & left, const LogitSnapshot & right) {
@@ -649,6 +658,7 @@ static Generation generate_greedy(
                 break;
             }
             generation.text += token_piece(vocab, token);
+            generation.ids.push_back(token);
             std::vector<llama_token> next = {token};
             decode_tokens(ctx, next, state.next_pos, seq, true);
             state.next_pos += 1;
@@ -691,6 +701,7 @@ int main(int argc, char ** argv) {
         ctx_params.n_ctx = args.n_ctx;
         ctx_params.n_batch = args.n_batch;
         ctx_params.n_seq_max = args.n_seq_max;
+        ctx_params.kv_unified = args.kv_unified;
         ctx_params.no_perf = false;
         if (args.dump_attention) {
             // kq_soft_max only exists when attention is not fused.
@@ -722,6 +733,7 @@ int main(int argc, char ** argv) {
         std::vector<std::string> op_outputs;
         std::vector<Comparison> comparisons;
         std::vector<Generation> generations;
+        std::vector<Verification> verifications;
         const Json & ops = plan.at("ops");
         if (!ops.is_array()) throw std::runtime_error("ops must be an array");
 
@@ -756,16 +768,35 @@ int main(int argc, char ** argv) {
             } else if (type == "copy") {
                 const int32_t from = get_int(op, "from");
                 const int32_t to = get_int(op, "to");
-                llama_memory_seq_cp(mem, from, to, -1, -1);
-                sequences[to] = sequences[from];
-                item << ",\"from\":" << from << ",\"to\":" << to;
+                // optional partial copy of the positions [first segment p0, last segment p1) (needs --kv-unified)
+                const Json * seg_first = op.find("first_segment");
+                if (seg_first == nullptr) {
+                    llama_memory_seq_cp(mem, from, to, -1, -1);
+                    sequences[to] = sequences[from];
+                    item << ",\"from\":" << from << ",\"to\":" << to;
+                } else {
+                    const SequenceState & src = sequences[from];
+                    const Range r0 = require_range(src, seg_first->string);
+                    const Range r1 = require_range(src, get_string(op, "last_segment"));
+                    llama_memory_seq_cp(mem, from, to, r0.p0, r1.p1);
+                    SequenceState & dst = sequences[to];
+                    for (const auto & [name, range] : src.ranges) {
+                        if (range.p0 >= r0.p0 && range.p1 <= r1.p1) dst.ranges[name] = range;
+                    }
+                    dst.next_pos = std::max(dst.next_pos, r1.p1);
+                    item << ",\"from\":" << from << ",\"to\":" << to << ",\"p0\":" << r0.p0 << ",\"p1\":" << r1.p1;
+                }
             } else if (type == "remove") {
                 const int32_t seq = get_int(op, "seq");
                 SequenceState & state = sequences[seq];
                 int32_t p0 = -1;
                 int32_t p1 = -1;
                 const Json * segment = op.find("segment");
-                if (segment != nullptr) {
+                const Json * from_seg = op.find("from_segment");
+                if (from_seg != nullptr) {
+                    p0 = require_range(state, from_seg->string).p0;
+                    p1 = -1;
+                } else if (segment != nullptr) {
                     if (!segment->is_string()) throw std::runtime_error("remove segment must be string");
                     const Range range = require_range(state, segment->string);
                     p0 = range.p0;
@@ -775,13 +806,24 @@ int main(int argc, char ** argv) {
                     p1 = get_int_default(op, "p1", -1);
                 }
                 const bool ok = llama_memory_seq_rm(mem, seq, p0, p1);
+                if (ok && p1 < 0 && p0 >= 0) {
+                    // truncation to the end: forget the dropped segments and move the write head back
+                    for (auto it = state.ranges.begin(); it != state.ranges.end();) {
+                        it = it->second.p0 >= p0 ? state.ranges.erase(it) : std::next(it);
+                    }
+                    state.next_pos = p0;
+                }
                 item << ",\"seq\":" << seq << ",\"p0\":" << p0 << ",\"p1\":" << p1 << ",\"seq_rm_returned\":" << (ok ? "true" : "false");
             } else if (type == "shift") {
                 const int32_t seq = get_int(op, "seq");
                 SequenceState & state = sequences[seq];
                 const int32_t p0 = resolve_position(op, state, "p0");
                 const int32_t p1 = get_int_default(op, "p1", -1);
-                const int32_t delta = resolve_delta(op, state);
+                // optional: read delta_segment from another sequence's bookkeeping
+                const Json * delta_seq = op.find("delta_seq");
+                const int32_t delta = delta_seq != nullptr
+                    ? resolve_delta(op, sequences[static_cast<int32_t>(delta_seq->number)])
+                    : resolve_delta(op, state);
                 llama_memory_seq_add(mem, seq, p0, p1, delta);
                 apply_shift_to_state(state, p0, p1, delta);
                 item << ",\"seq\":" << seq << ",\"p0\":" << p0 << ",\"p1\":" << p1 << ",\"delta\":" << delta;
@@ -813,6 +855,50 @@ int main(int argc, char ** argv) {
                 item << ",\"text\":\"" << json_escape(generation.text) << "\"";
                 item << ",\"generation_latency_ms\":" << generation.latency_ms;
                 generations.push_back(std::move(generation));
+            } else if (type == "verify") {
+                // teacher forcing: feed a reference generation into a scratch copy of seq and record, per
+                // position, whether this seq's greedy choice equals the reference token. This is the
+                // per-token acceptance rate of greedy speculative decoding with this seq as the drafter.
+                const int32_t seq = get_int(op, "seq");
+                const int32_t scratch = get_int(op, "scratch");
+                const std::string against = get_string(op, "against");
+                const std::string label = get_string(op, "label");
+                const Generation * ref = nullptr;
+                for (const auto & g : generations) if (g.label == against) ref = &g;
+                if (ref == nullptr) throw std::runtime_error("verify: unknown generation " + against);
+                const SequenceState & src = sequences[seq];
+                if (!src.has_logits) throw std::runtime_error("verify: seq has no query logits");
+                llama_memory_seq_rm(mem, scratch, -1, -1);
+                llama_memory_seq_cp(mem, seq, scratch, -1, -1);
+                Verification v;
+                v.label = label;
+                const auto & lg = src.logits.logits;
+                const llama_token first = static_cast<llama_token>(std::distance(lg.begin(), std::max_element(lg.begin(), lg.end())));
+                if (!ref->ids.empty()) v.matches += first == ref->ids[0] ? '1' : '0';
+                const int32_t n = static_cast<int32_t>(ref->ids.size()) - 1;
+                if (n > 0) {
+                    llama_batch batch = llama_batch_init(n, 0, 1);
+                    batch.n_tokens = n;
+                    for (int32_t i = 0; i < n; ++i) {
+                        batch.token[i] = ref->ids[i];
+                        batch.pos[i] = src.next_pos + i;
+                        batch.n_seq_id[i] = 1;
+                        batch.seq_id[i][0] = scratch;
+                        batch.logits[i] = 1;
+                    }
+                    const int rc = llama_decode(ctx, batch);
+                    llama_batch_free(batch);
+                    if (rc != 0) throw std::runtime_error("verify decode failed rc=" + std::to_string(rc));
+                    const int32_t n_vocab = llama_vocab_n_tokens(vocab);
+                    for (int32_t i = 0; i < n; ++i) {
+                        const float * l = llama_get_logits_ith(ctx, i);
+                        const llama_token t = static_cast<llama_token>(std::distance(l, std::max_element(l, l + n_vocab)));
+                        v.matches += t == ref->ids[i + 1] ? '1' : '0';
+                    }
+                }
+                llama_memory_seq_rm(mem, scratch, -1, -1);
+                item << ",\"seq\":" << seq << ",\"label\":\"" << json_escape(label) << "\",\"matches\":\"" << v.matches << "\"";
+                verifications.push_back(std::move(v));
             } else {
                 throw std::runtime_error("unknown op: " + type);
             }
@@ -893,6 +979,11 @@ int main(int argc, char ** argv) {
                 c.top_k_overlap,
                 c.left_top,
                 c.right_top);
+        }
+        std::printf("},\n");
+        std::printf("  \"verifications\":{");
+        for (size_t i = 0; i < verifications.size(); ++i) {
+            std::printf("%s\"%s\":\"%s\"", i == 0 ? "" : ",", json_escape(verifications[i].label).c_str(), verifications[i].matches.c_str());
         }
         std::printf("},\n");
         std::printf("  \"generations\":{");

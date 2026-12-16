@@ -1,0 +1,367 @@
+{
+ "docs": [
+  "docs/android.md",
+  "docs/backend/AOCL.md",
+  "docs/backend/CUDA-FEDORA.md",
+  "docs/backend/ET.md",
+  "docs/backend/OPENCL.md",
+  "docs/backend/VirtGPU/configuration.md",
+  "docs/backend/VirtGPU/development.md",
+  "docs/backend/VirtGPU.md"
+ ],
+ "reuse": 256,
+ "runs": [
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 3602.653,
+   "cache_n": 1635,
+   "wall_s": 4.546,
+   "text": "tool result 0\ntool result 2\ntool result 3\ntool result 4\ntool result 5\ntool result 6\ntool result 7\nEND\nOkay, let me try to figure out how to answer this question. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by \"END\". \n\nFirst, I need to recall the previous interactions. The user provided several tool",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 3604.748,
+   "cache_n": 1635,
+   "wall_s": 4.556,
+   "text": "tool result 0\ntool result 2\ntool result 3\ntool result 4\ntool result 5\ntool result 6\ntool result 7\nEND\nOkay, let me try to figure out how to answer this question. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by \"END\". \n\nFirst, I need to recall the previous interactions. The user provided several tool",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 3599.713,
+   "cache_n": 1635,
+   "wall_s": 4.546,
+   "text": "tool result 0\ntool result 2\ntool result 3\ntool result 4\ntool result 5\ntool result 6\ntool result 7\nEND\nOkay, let me try to figure out how to answer this question. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by \"END\". \n\nFirst, I need to recall the previous interactions. The user provided several tool",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13551,
+   "prompt_ms": 3604.922,
+   "cache_n": 1635,
+   "wall_s": 4.549,
+   "text": "tool result 0\ntool result 2\ntool result 3\ntool result 4\ntool result 5\ntool result 6\ntool result 7\nEND\nOkay, let me try to figure out how to answer this question. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by \"END\". \n\nFirst, I need to recall the previous interactions. The user provided several tool",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1478.654,
+   "cache_n": 8399,
+   "wall_s": 2.397,
+   "text": "/tool result 0\n/tool result 1\n/tool result 2\n/tool result 3\n/tool result 5\n/tool result 6\n/tool result 7\nEND\n\nOkay, let me go through the tool results to figure out which ones are still present. The user mentioned that some results were cleared, so I need to check each one.\n\nStarting with tool result 0: The user provided a detailed Android documentation. It's still there because there's no mention",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1479.406,
+   "cache_n": 8399,
+   "wall_s": 2.401,
+   "text": "/tool result 0\n/tool result 1\n/tool result 2\n/tool result 3\n/tool result 5\n/tool result 6\n/tool result 7\nEND\n\nOkay, let me go through the tool results to figure out which ones are still present. The user mentioned that some results were cleared, so I need to check each one.\n\nStarting with tool result 0: The user provided a detailed Android documentation. It's still there because there's no mention",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1480.339,
+   "cache_n": 8399,
+   "wall_s": 2.4,
+   "text": "/tool result 0\n/tool result 1\n/tool result 2\n/tool result 3\n/tool result 5\n/tool result 6\n/tool result 7\nEND\n\nOkay, let me go through the tool results to figure out which ones are still present. The user mentioned that some results were cleared, so I need to check each one.\n\nStarting with tool result 0: The user provided a detailed Android documentation. It's still there because there's no mention",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5100,
+   "prompt_ms": 1481.332,
+   "cache_n": 8399,
+   "wall_s": 2.402,
+   "text": "/tool result 0\n/tool result 1\n/tool result 2\n/tool result 3\n/tool result 5\n/tool result 6\n/tool result 7\nEND\n\nOkay, let me go through the tool results to figure out which ones are still present. The user mentioned that some results were cleared, so I need to check each one.\n\nStarting with tool result 0: The user provided a detailed Android documentation. It's still there because there's no mention",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 500.147,
+   "cache_n": 13901,
+   "wall_s": 1.45,
+   "text": "/tool_result_0\n/tool_result_1\n/tool_result_2\n/tool_result_3\n/tool_result_4\n/tool_result_5\n/tool_result_7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by END. \n\nFirst, I need to recall which tool results were kept and which were cleared. From the",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 500.803,
+   "cache_n": 13901,
+   "wall_s": 1.452,
+   "text": "/tool_result_0\n/tool_result_1\n/tool_result_2\n/tool_result_3\n/tool_result_4\n/tool_result_5\n/tool_result_7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by END. \n\nFirst, I need to recall which tool results were kept and which were cleared. From the",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 501.232,
+   "cache_n": 13901,
+   "wall_s": 1.45,
+   "text": "/tool_result_0\n/tool_result_1\n/tool_result_2\n/tool_result_3\n/tool_result_4\n/tool_result_5\n/tool_result_7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by END. \n\nFirst, I need to recall which tool results were kept and which were cleared. From the",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1517,
+   "prompt_ms": 500.944,
+   "cache_n": 13901,
+   "wall_s": 1.451,
+   "text": "/tool_result_0\n/tool_result_1\n/tool_result_2\n/tool_result_3\n/tool_result_4\n/tool_result_5\n/tool_result_7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, one per line, in order, followed by END. \n\nFirst, I need to recall which tool results were kept and which were cleared. From the",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 2425.841,
+   "cache_n": 1635,
+   "wall_s": 3.309,
+   "text": "/tool result 0\n/tool result 2\n/tool result 4\n/tool result 6\n/tool result 7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, not cleared, one per line in order, then write END. \n\nLooking back at the history, the tool results are numbered from 0 to 7. The user mentioned that some results were cleared",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 2422.336,
+   "cache_n": 1635,
+   "wall_s": 3.304,
+   "text": "/tool result 0\n/tool result 2\n/tool result 4\n/tool result 6\n/tool result 7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, not cleared, one per line in order, then write END. \n\nLooking back at the history, the tool results are numbered from 0 to 7. The user mentioned that some results were cleared",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 2420.268,
+   "cache_n": 1635,
+   "wall_s": 3.303,
+   "text": "/tool result 0\n/tool result 2\n/tool result 4\n/tool result 6\n/tool result 7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, not cleared, one per line in order, then write END. \n\nLooking back at the history, the tool results are numbered from 0 to 7. The user mentioned that some results were cleared",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9709,
+   "prompt_ms": 2417.758,
+   "cache_n": 1635,
+   "wall_s": 3.3,
+   "text": "/tool result 0\n/tool result 2\n/tool result 4\n/tool result 6\n/tool result 7\nEND\nOkay, let me try to figure out the answer here. The user is asking to list the paths of the tool results that are still present, not cleared, one per line in order, then write END. \n\nLooking back at the history, the tool results are numbered from 0 to 7. The user mentioned that some results were cleared",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  }
+ ]
+}

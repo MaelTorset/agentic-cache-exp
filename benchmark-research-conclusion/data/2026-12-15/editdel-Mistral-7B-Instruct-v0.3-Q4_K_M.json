@@ -1,0 +1,367 @@
+{
+ "docs": [
+  "docs/android.md",
+  "docs/backend/AOCL.md",
+  "docs/backend/CUDA-FEDORA.md",
+  "docs/backend/ET.md",
+  "docs/backend/OPENCL.md",
+  "docs/backend/VirtGPU/configuration.md",
+  "docs/backend/VirtGPU/development.md",
+  "docs/backend/VirtGPU.md"
+ ],
+ "reuse": 256,
+ "runs": [
+  {
+   "prompt_n": 17173,
+   "prompt_ms": 4590.979,
+   "cache_n": 1978,
+   "wall_s": 5.293,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 36.702,
+   "cache_n": 19150,
+   "wall_s": 0.503,
+   "text": "docs/android.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 17173,
+   "prompt_ms": 4592.503,
+   "cache_n": 1978,
+   "wall_s": 5.292,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 36.467,
+   "cache_n": 19150,
+   "wall_s": 0.502,
+   "text": "docs/android.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 6526,
+   "prompt_ms": 1908.65,
+   "cache_n": 10471,
+   "wall_s": 2.591,
+   "text": "docs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\ndocs/backend/VirtGPU/development.md\nEND",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 31.211,
+   "cache_n": 16996,
+   "wall_s": 0.636,
+   "text": "docs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 6526,
+   "prompt_ms": 1909.848,
+   "cache_n": 10471,
+   "wall_s": 2.592,
+   "text": "docs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\ndocs/backend/VirtGPU/development.md\nEND",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 31.419,
+   "cache_n": 16996,
+   "wall_s": 0.636,
+   "text": "docs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1840,
+   "prompt_ms": 618.251,
+   "cache_n": 17497,
+   "wall_s": 1.311,
+   "text": "\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 28.328,
+   "cache_n": 19336,
+   "wall_s": 0.741,
+   "text": "\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1840,
+   "prompt_ms": 615.335,
+   "cache_n": 17497,
+   "wall_s": 1.31,
+   "text": "\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 28.522,
+   "cache_n": 19336,
+   "wall_s": 0.742,
+   "text": "\ndocs/android.md\ndocs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU.md\n\nEND",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 12297,
+   "prompt_ms": 3055.242,
+   "cache_n": 1978,
+   "wall_s": 3.526,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 34.306,
+   "cache_n": 14274,
+   "wall_s": 0.96,
+   "text": "\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/SYCL.md\ndocs/backend/VirtGPU.md\ndocs/build.md\ndocs/llama.cpp.md\ndocs/llama.md\ndocs/models.md\ndocs/models/README.md\ndocs/models/llama3.2.",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 12297,
+   "prompt_ms": 3052.321,
+   "cache_n": 1978,
+   "wall_s": 3.523,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 34.377,
+   "cache_n": 14274,
+   "wall_s": 0.961,
+   "text": "\ndocs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/SYCL.md\ndocs/backend/VirtGPU.md\ndocs/build.md\ndocs/llama.cpp.md\ndocs/llama.md\ndocs/models.md\ndocs/models/README.md\ndocs/models/llama3.2.",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  }
+ ]
+}

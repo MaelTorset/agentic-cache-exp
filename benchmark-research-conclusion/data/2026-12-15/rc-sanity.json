@@ -1,0 +1,1201 @@
+{
+ "model": "/root/w/models/Qwen3-4B-Q4_K_M.gguf",
+ "n_chunks": 8,
+ "steps": [
+  0,
+  1,
+  2,
+  4,
+  8
+ ],
+ "records": [
+  {
+   "case": "filler__middle__short",
+   "kind": "filler",
+   "position": "middle",
+   "length": "short",
+   "variants": [
+    "head_0",
+    "head_1",
+    "head_2",
+    "head_4",
+    "head_8",
+    "tail_1",
+    "tail_2",
+    "tail_4"
+   ],
+   "native": {
+    "benchmark": "semantic_kv_plan",
+    "model": "/root/w/models/Qwen3-4B-Q4_K_M.gguf",
+    "config": {
+     "top_k": 20,
+     "ctx": 32768,
+     "threads": 8,
+     "seqs": 10
+    },
+    "segments": {
+     "prefix": {
+      "tokens": 125
+     },
+     "query": {
+      "tokens": 18
+     },
+     "span": {
+      "tokens": 76
+     },
+     "suffix_0": {
+      "tokens": 41
+     },
+     "suffix_1": {
+      "tokens": 17
+     },
+     "suffix_2": {
+      "tokens": 29
+     },
+     "suffix_3": {
+      "tokens": 48
+     },
+     "suffix_4": {
+      "tokens": 1
+     },
+     "suffix_5": {
+      "tokens": 25
+     },
+     "suffix_6": {
+      "tokens": 25
+     },
+     "suffix_7": {
+      "tokens": 1
+     }
+    },
+    "ops": [
+     {
+      "index": 0,
+      "op": "eval",
+      "seq": 0,
+      "segment": "prefix",
+      "p0": 0,
+      "p1": 125,
+      "tokens": 125,
+      "latency_ms": 24.0569,
+      "ok": true
+     },
+     {
+      "index": 1,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_0",
+      "p0": 125,
+      "p1": 166,
+      "tokens": 41,
+      "latency_ms": 18.4675,
+      "ok": true
+     },
+     {
+      "index": 2,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_1",
+      "p0": 166,
+      "p1": 183,
+      "tokens": 17,
+      "latency_ms": 12.7259,
+      "ok": true
+     },
+     {
+      "index": 3,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_2",
+      "p0": 183,
+      "p1": 212,
+      "tokens": 29,
+      "latency_ms": 7.10301,
+      "ok": true
+     },
+     {
+      "index": 4,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_3",
+      "p0": 212,
+      "p1": 260,
+      "tokens": 48,
+      "latency_ms": 9.62397,
+      "ok": true
+     },
+     {
+      "index": 5,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_4",
+      "p0": 260,
+      "p1": 261,
+      "tokens": 1,
+      "latency_ms": 19.7901,
+      "ok": true
+     },
+     {
+      "index": 6,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_5",
+      "p0": 261,
+      "p1": 286,
+      "tokens": 25,
+      "latency_ms": 5.55423,
+      "ok": true
+     },
+     {
+      "index": 7,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_6",
+      "p0": 286,
+      "p1": 311,
+      "tokens": 25,
+      "latency_ms": 14.3934,
+      "ok": true
+     },
+     {
+      "index": 8,
+      "op": "eval",
+      "seq": 0,
+      "segment": "suffix_7",
+      "p0": 311,
+      "p1": 312,
+      "tokens": 1,
+      "latency_ms": 2.92504,
+      "ok": true
+     },
+     {
+      "index": 9,
+      "op": "eval",
+      "seq": 0,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 11.5853,
+      "ok": true
+     },
+     {
+      "index": 10,
+      "op": "eval",
+      "seq": 1,
+      "segment": "prefix",
+      "p0": 0,
+      "p1": 125,
+      "tokens": 125,
+      "latency_ms": 5.81538,
+      "ok": true
+     },
+     {
+      "index": 11,
+      "op": "eval",
+      "seq": 1,
+      "segment": "span",
+      "p0": 125,
+      "p1": 201,
+      "tokens": 76,
+      "latency_ms": 18.4539,
+      "ok": true
+     },
+     {
+      "index": 12,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_0",
+      "p0": 201,
+      "p1": 242,
+      "tokens": 41,
+      "latency_ms": 12.5149,
+      "ok": true
+     },
+     {
+      "index": 13,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_1",
+      "p0": 242,
+      "p1": 259,
+      "tokens": 17,
+      "latency_ms": 9.19822,
+      "ok": true
+     },
+     {
+      "index": 14,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_2",
+      "p0": 259,
+      "p1": 288,
+      "tokens": 29,
+      "latency_ms": 7.23318,
+      "ok": true
+     },
+     {
+      "index": 15,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_3",
+      "p0": 288,
+      "p1": 336,
+      "tokens": 48,
+      "latency_ms": 8.94992,
+      "ok": true
+     },
+     {
+      "index": 16,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_4",
+      "p0": 336,
+      "p1": 337,
+      "tokens": 1,
+      "latency_ms": 9.46532,
+      "ok": true
+     },
+     {
+      "index": 17,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_5",
+      "p0": 337,
+      "p1": 362,
+      "tokens": 25,
+      "latency_ms": 6.73051,
+      "ok": true
+     },
+     {
+      "index": 18,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_6",
+      "p0": 362,
+      "p1": 387,
+      "tokens": 25,
+      "latency_ms": 7.07101,
+      "ok": true
+     },
+     {
+      "index": 19,
+      "op": "eval",
+      "seq": 1,
+      "segment": "suffix_7",
+      "p0": 387,
+      "p1": 388,
+      "tokens": 1,
+      "latency_ms": 7.97583,
+      "ok": true
+     },
+     {
+      "index": 20,
+      "op": "remove",
+      "seq": 1,
+      "p0": 125,
+      "p1": 201,
+      "seq_rm_returned": true,
+      "latency_ms": 0.013655,
+      "ok": true
+     },
+     {
+      "index": 21,
+      "op": "shift",
+      "seq": 1,
+      "p0": 201,
+      "p1": -1,
+      "delta": -76,
+      "latency_ms": 0.116292,
+      "ok": true
+     },
+     {
+      "index": 22,
+      "op": "copy",
+      "from": 1,
+      "to": 2,
+      "latency_ms": 0.043033,
+      "ok": true
+     },
+     {
+      "index": 23,
+      "op": "eval",
+      "seq": 2,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 24.6665,
+      "ok": true
+     },
+     {
+      "index": 24,
+      "op": "compare",
+      "left": 0,
+      "right": 2,
+      "label": "head_0",
+      "latency_ms": 0.260535,
+      "ok": true
+     },
+     {
+      "index": 25,
+      "op": "generate",
+      "seq": 2,
+      "label": "gen_head_0",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\n```ts\n",
+      "generation_latency_ms": 231.417,
+      "latency_ms": 231.428,
+      "ok": true
+     },
+     {
+      "index": 26,
+      "op": "copy",
+      "from": 1,
+      "to": 3,
+      "latency_ms": 0.040779,
+      "ok": true
+     },
+     {
+      "index": 27,
+      "op": "remove",
+      "seq": 3,
+      "p0": 125,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.011966,
+      "ok": true
+     },
+     {
+      "index": 28,
+      "op": "eval",
+      "seq": 3,
+      "segment": "suffix_0",
+      "p0": 125,
+      "p1": 166,
+      "tokens": 41,
+      "latency_ms": 7.09452,
+      "ok": true
+     },
+     {
+      "index": 29,
+      "op": "copy",
+      "from": 1,
+      "to": 3,
+      "p0": 166,
+      "p1": 312,
+      "latency_ms": 0.030105,
+      "ok": true
+     },
+     {
+      "index": 30,
+      "op": "eval",
+      "seq": 3,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 15.2287,
+      "ok": true
+     },
+     {
+      "index": 31,
+      "op": "compare",
+      "left": 0,
+      "right": 3,
+      "label": "head_1",
+      "latency_ms": 0.286153,
+      "ok": true
+     },
+     {
+      "index": 32,
+      "op": "generate",
+      "seq": 3,
+      "label": "gen_head_1",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\n```ts\n",
+      "generation_latency_ms": 232.594,
+      "latency_ms": 232.603,
+      "ok": true
+     },
+     {
+      "index": 33,
+      "op": "copy",
+      "from": 1,
+      "to": 4,
+      "latency_ms": 0.040992,
+      "ok": true
+     },
+     {
+      "index": 34,
+      "op": "remove",
+      "seq": 4,
+      "p0": 125,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.011921,
+      "ok": true
+     },
+     {
+      "index": 35,
+      "op": "eval",
+      "seq": 4,
+      "segment": "suffix_0",
+      "p0": 125,
+      "p1": 166,
+      "tokens": 41,
+      "latency_ms": 7.08542,
+      "ok": true
+     },
+     {
+      "index": 36,
+      "op": "eval",
+      "seq": 4,
+      "segment": "suffix_1",
+      "p0": 166,
+      "p1": 183,
+      "tokens": 17,
+      "latency_ms": 9.60408,
+      "ok": true
+     },
+     {
+      "index": 37,
+      "op": "copy",
+      "from": 1,
+      "to": 4,
+      "p0": 183,
+      "p1": 312,
+      "latency_ms": 0.028768,
+      "ok": true
+     },
+     {
+      "index": 38,
+      "op": "eval",
+      "seq": 4,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 12.5986,
+      "ok": true
+     },
+     {
+      "index": 39,
+      "op": "compare",
+      "left": 0,
+      "right": 4,
+      "label": "head_2",
+      "latency_ms": 0.260541,
+      "ok": true
+     },
+     {
+      "index": 40,
+      "op": "generate",
+      "seq": 4,
+      "label": "gen_head_2",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None",
+      "generation_latency_ms": 232.532,
+      "latency_ms": 232.546,
+      "ok": true
+     },
+     {
+      "index": 41,
+      "op": "copy",
+      "from": 1,
+      "to": 5,
+      "latency_ms": 0.04298,
+      "ok": true
+     },
+     {
+      "index": 42,
+      "op": "remove",
+      "seq": 5,
+      "p0": 125,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.012555,
+      "ok": true
+     },
+     {
+      "index": 43,
+      "op": "eval",
+      "seq": 5,
+      "segment": "suffix_0",
+      "p0": 125,
+      "p1": 166,
+      "tokens": 41,
+      "latency_ms": 7.22423,
+      "ok": true
+     },
+     {
+      "index": 44,
+      "op": "eval",
+      "seq": 5,
+      "segment": "suffix_1",
+      "p0": 166,
+      "p1": 183,
+      "tokens": 17,
+      "latency_ms": 9.78288,
+      "ok": true
+     },
+     {
+      "index": 45,
+      "op": "eval",
+      "seq": 5,
+      "segment": "suffix_2",
+      "p0": 183,
+      "p1": 212,
+      "tokens": 29,
+      "latency_ms": 7.41833,
+      "ok": true
+     },
+     {
+      "index": 46,
+      "op": "eval",
+      "seq": 5,
+      "segment": "suffix_3",
+      "p0": 212,
+      "p1": 260,
+      "tokens": 48,
+      "latency_ms": 9.05272,
+      "ok": true
+     },
+     {
+      "index": 47,
+      "op": "copy",
+      "from": 1,
+      "to": 5,
+      "p0": 260,
+      "p1": 312,
+      "latency_ms": 0.025308,
+      "ok": true
+     },
+     {
+      "index": 48,
+      "op": "eval",
+      "seq": 5,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 16.1544,
+      "ok": true
+     },
+     {
+      "index": 49,
+      "op": "compare",
+      "left": 0,
+      "right": 5,
+      "label": "head_4",
+      "latency_ms": 0.257759,
+      "ok": true
+     },
+     {
+      "index": 50,
+      "op": "generate",
+      "seq": 5,
+      "label": "gen_head_4",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None",
+      "generation_latency_ms": 231.909,
+      "latency_ms": 231.917,
+      "ok": true
+     },
+     {
+      "index": 51,
+      "op": "copy",
+      "from": 1,
+      "to": 6,
+      "latency_ms": 0.040859,
+      "ok": true
+     },
+     {
+      "index": 52,
+      "op": "remove",
+      "seq": 6,
+      "p0": 125,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.012043,
+      "ok": true
+     },
+     {
+      "index": 53,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_0",
+      "p0": 125,
+      "p1": 166,
+      "tokens": 41,
+      "latency_ms": 7.09912,
+      "ok": true
+     },
+     {
+      "index": 54,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_1",
+      "p0": 166,
+      "p1": 183,
+      "tokens": 17,
+      "latency_ms": 9.63879,
+      "ok": true
+     },
+     {
+      "index": 55,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_2",
+      "p0": 183,
+      "p1": 212,
+      "tokens": 29,
+      "latency_ms": 7.26121,
+      "ok": true
+     },
+     {
+      "index": 56,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_3",
+      "p0": 212,
+      "p1": 260,
+      "tokens": 48,
+      "latency_ms": 8.89902,
+      "ok": true
+     },
+     {
+      "index": 57,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_4",
+      "p0": 260,
+      "p1": 261,
+      "tokens": 1,
+      "latency_ms": 9.80372,
+      "ok": true
+     },
+     {
+      "index": 58,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_5",
+      "p0": 261,
+      "p1": 286,
+      "tokens": 25,
+      "latency_ms": 5.61628,
+      "ok": true
+     },
+     {
+      "index": 59,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_6",
+      "p0": 286,
+      "p1": 311,
+      "tokens": 25,
+      "latency_ms": 8.00192,
+      "ok": true
+     },
+     {
+      "index": 60,
+      "op": "eval",
+      "seq": 6,
+      "segment": "suffix_7",
+      "p0": 311,
+      "p1": 312,
+      "tokens": 1,
+      "latency_ms": 8.11063,
+      "ok": true
+     },
+     {
+      "index": 61,
+      "op": "eval",
+      "seq": 6,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 10.8345,
+      "ok": true
+     },
+     {
+      "index": 62,
+      "op": "compare",
+      "left": 0,
+      "right": 6,
+      "label": "head_8",
+      "latency_ms": 0.290273,
+      "ok": true
+     },
+     {
+      "index": 63,
+      "op": "generate",
+      "seq": 6,
+      "label": "gen_head_8",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets",
+      "generation_latency_ms": 230.839,
+      "latency_ms": 230.85,
+      "ok": true
+     },
+     {
+      "index": 64,
+      "op": "copy",
+      "from": 1,
+      "to": 7,
+      "latency_ms": 0.044146,
+      "ok": true
+     },
+     {
+      "index": 65,
+      "op": "remove",
+      "seq": 7,
+      "p0": 311,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.002344,
+      "ok": true
+     },
+     {
+      "index": 66,
+      "op": "eval",
+      "seq": 7,
+      "segment": "suffix_7",
+      "p0": 311,
+      "p1": 312,
+      "tokens": 1,
+      "latency_ms": 6.76268,
+      "ok": true
+     },
+     {
+      "index": 67,
+      "op": "eval",
+      "seq": 7,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 10.7922,
+      "ok": true
+     },
+     {
+      "index": 68,
+      "op": "compare",
+      "left": 0,
+      "right": 7,
+      "label": "tail_1",
+      "latency_ms": 0.258032,
+      "ok": true
+     },
+     {
+      "index": 69,
+      "op": "generate",
+      "seq": 7,
+      "label": "gen_tail_1",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` without the `Secure` flag. The current code",
+      "generation_latency_ms": 231.713,
+      "latency_ms": 231.726,
+      "ok": true
+     },
+     {
+      "index": 70,
+      "op": "copy",
+      "from": 1,
+      "to": 8,
+      "latency_ms": 0.04565,
+      "ok": true
+     },
+     {
+      "index": 71,
+      "op": "remove",
+      "seq": 8,
+      "p0": 286,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.004897,
+      "ok": true
+     },
+     {
+      "index": 72,
+      "op": "eval",
+      "seq": 8,
+      "segment": "suffix_6",
+      "p0": 286,
+      "p1": 311,
+      "tokens": 25,
+      "latency_ms": 7.12521,
+      "ok": true
+     },
+     {
+      "index": 73,
+      "op": "eval",
+      "seq": 8,
+      "segment": "suffix_7",
+      "p0": 311,
+      "p1": 312,
+      "tokens": 1,
+      "latency_ms": 7.92586,
+      "ok": true
+     },
+     {
+      "index": 74,
+      "op": "eval",
+      "seq": 8,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 11.1271,
+      "ok": true
+     },
+     {
+      "index": 75,
+      "op": "compare",
+      "left": 0,
+      "right": 8,
+      "label": "tail_2",
+      "latency_ms": 0.268927,
+      "ok": true
+     },
+     {
+      "index": 76,
+      "op": "generate",
+      "seq": 8,
+      "label": "gen_tail_2",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None",
+      "generation_latency_ms": 234.545,
+      "latency_ms": 234.554,
+      "ok": true
+     },
+     {
+      "index": 77,
+      "op": "copy",
+      "from": 1,
+      "to": 9,
+      "latency_ms": 0.04114,
+      "ok": true
+     },
+     {
+      "index": 78,
+      "op": "remove",
+      "seq": 9,
+      "p0": 260,
+      "p1": -1,
+      "seq_rm_returned": true,
+      "latency_ms": 0.006041,
+      "ok": true
+     },
+     {
+      "index": 79,
+      "op": "eval",
+      "seq": 9,
+      "segment": "suffix_4",
+      "p0": 260,
+      "p1": 261,
+      "tokens": 1,
+      "latency_ms": 6.12057,
+      "ok": true
+     },
+     {
+      "index": 80,
+      "op": "eval",
+      "seq": 9,
+      "segment": "suffix_5",
+      "p0": 261,
+      "p1": 286,
+      "tokens": 25,
+      "latency_ms": 5.73063,
+      "ok": true
+     },
+     {
+      "index": 81,
+      "op": "eval",
+      "seq": 9,
+      "segment": "suffix_6",
+      "p0": 286,
+      "p1": 311,
+      "tokens": 25,
+      "latency_ms": 9.46515,
+      "ok": true
+     },
+     {
+      "index": 82,
+      "op": "eval",
+      "seq": 9,
+      "segment": "suffix_7",
+      "p0": 311,
+      "p1": 312,
+      "tokens": 1,
+      "latency_ms": 7.61239,
+      "ok": true
+     },
+     {
+      "index": 83,
+      "op": "eval",
+      "seq": 9,
+      "segment": "query",
+      "p0": 312,
+      "p1": 330,
+      "tokens": 18,
+      "latency_ms": 11.0703,
+      "ok": true
+     },
+     {
+      "index": 84,
+      "op": "compare",
+      "left": 0,
+      "right": 9,
+      "label": "tail_4",
+      "latency_ms": 0.260729,
+      "ok": true
+     },
+     {
+      "index": 85,
+      "op": "generate",
+      "seq": 9,
+      "label": "gen_tail_4",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets",
+      "generation_latency_ms": 232.113,
+      "latency_ms": 232.122,
+      "ok": true
+     },
+     {
+      "index": 86,
+      "op": "generate",
+      "seq": 0,
+      "label": "gen_clean",
+      "tokens": 48,
+      "stopped_eog": false,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets",
+      "generation_latency_ms": 234.132,
+      "latency_ms": 234.142,
+      "ok": true
+     }
+    ],
+    "sequences": {
+     "0": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 378
+     },
+     "1": {
+      "pos_min": 0,
+      "pos_max": 311,
+      "next_pos": 312,
+      "tokens_evaled": 388
+     },
+     "2": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 454
+     },
+     "3": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 495
+     },
+     "4": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 512
+     },
+     "5": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 589
+     },
+     "6": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 641
+     },
+     "7": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 455
+     },
+     "8": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 480
+     },
+     "9": {
+      "pos_min": 0,
+      "pos_max": 377,
+      "next_pos": 378,
+      "tokens_evaled": 506
+     }
+    },
+    "comparisons": {
+     "head_0": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.23162363,
+      "rms_diff": 0.2808448,
+      "max_abs_diff": 2.28541756,
+      "cosine_similarity": 0.9970647,
+      "top_k_overlap": 20,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "head_1": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.22815638,
+      "rms_diff": 0.28184219,
+      "max_abs_diff": 2.26895046,
+      "cosine_similarity": 0.99693772,
+      "top_k_overlap": 19,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "head_2": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.21734138,
+      "rms_diff": 0.27189329,
+      "max_abs_diff": 2.44629383,
+      "cosine_similarity": 0.99705579,
+      "top_k_overlap": 19,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "head_4": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.19159704,
+      "rms_diff": 0.23714405,
+      "max_abs_diff": 1.90660191,
+      "cosine_similarity": 0.99767828,
+      "top_k_overlap": 19,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "head_8": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "max_abs_diff": 0.0,
+      "cosine_similarity": 1.0,
+      "top_k_overlap": 20,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "tail_1": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.19635497,
+      "rms_diff": 0.24272722,
+      "max_abs_diff": 2.09421825,
+      "cosine_similarity": 0.99760335,
+      "top_k_overlap": 20,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "tail_2": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.23163995,
+      "rms_diff": 0.27817185,
+      "max_abs_diff": 2.11268997,
+      "cosine_similarity": 0.99732578,
+      "top_k_overlap": 19,
+      "left_top": 198,
+      "right_top": 198
+     },
+     "tail_4": {
+      "top_token_match": true,
+      "mean_abs_diff": 0.14623738,
+      "rms_diff": 0.18449134,
+      "max_abs_diff": 1.25182915,
+      "cosine_similarity": 0.99858537,
+      "top_k_overlap": 19,
+      "left_top": 198,
+      "right_top": 198
+     }
+    },
+    "generations": {
+     "gen_head_0": {
+      "seq": 2,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 231.416656,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\n```ts\n"
+     },
+     "gen_head_1": {
+      "seq": 3,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 232.593524,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\n```ts\n"
+     },
+     "gen_head_2": {
+      "seq": 4,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 232.531826,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None"
+     },
+     "gen_head_4": {
+      "seq": 5,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 231.908509,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None"
+     },
+     "gen_head_8": {
+      "seq": 6,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 230.83902,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets"
+     },
+     "gen_tail_1": {
+      "seq": 7,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 231.712663,
+      "text": "\n\nbackend/src/auth/cookie.ts\n\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` without the `Secure` flag. The current code"
+     },
+     "gen_tail_2": {
+      "seq": 8,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 234.544908,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` without the `Secure` flag in the development environment. The current code sets `sameSite` to `None"
+     },
+     "gen_tail_4": {
+      "seq": 9,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 232.113447,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets"
+     },
+     "gen_clean": {
+      "seq": 0,
+      "tokens": 48,
+      "stopped_eog": false,
+      "latency_ms": 234.132488,
+      "text": "\n\nbackend/src/auth/cookie.ts\nThe test is failing because the `SameSite` value is set to `None` in development, but it should be `Lax` instead. Let's fix that.\n\nThe current code sets"
+     }
+    }
+   },
+   "seconds": 3.56
+  }
+ ],
+ "seconds": 3.6
+}

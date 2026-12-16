@@ -1,0 +1,367 @@
+{
+ "docs": [
+  "docs/android.md",
+  "docs/backend/AOCL.md",
+  "docs/backend/CUDA-FEDORA.md",
+  "docs/backend/ET.md",
+  "docs/backend/OPENCL.md",
+  "docs/backend/VirtGPU/configuration.md",
+  "docs/backend/VirtGPU/development.md",
+  "docs/backend/VirtGPU.md"
+ ],
+ "reuse": 256,
+ "runs": [
+  {
+   "prompt_n": 13219,
+   "prompt_ms": 3270.395,
+   "cache_n": 1601,
+   "wall_s": 4.147,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  # The END. marks the end of the tool results.  # The END. marks the end of the tool results.  # The END. marks the end of the tool results.  # The END.",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 34.71,
+   "cache_n": 14819,
+   "wall_s": 0.929,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/CUDA-FEDORA.md\ntool result 2: read docs/backend/ET.md\ntool result 3: read docs/backend/OPENCL.md\ntool result 4: read docs/backend/VirtGPU/configuration.md\ntool result 5: read docs/backend/VirtGPU/development.md\ntool result 6: read docs/backend/VirtGPU.md\nEND.  end",
+   "pattern": "clear_1",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 13219,
+   "prompt_ms": 3404.454,
+   "cache_n": 1601,
+   "wall_s": 4.28,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  # The END. marks the end of the tool results.  # The END. marks the end of the tool results.  # The END. marks the end of the tool results.  # The END.",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 62.576,
+   "cache_n": 14819,
+   "wall_s": 1.698,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/CUDA-FEDORA.md\ntool result 2: read docs/backend/ET.md\ntool result 3: read docs/backend/OPENCL.md\ntool result 4: read docs/backend/VirtGPU/configuration.md\ntool result 5: read docs/backend/VirtGPU/development.md\ntool result 6: read docs/backend/VirtGPU.md\nEND.  end",
+   "pattern": "clear_1",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5043,
+   "prompt_ms": 1358.756,
+   "cache_n": 8206,
+   "wall_s": 2.211,
+   "text": "docs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  # cleared tool results: 0, 1, 2, 3, 5, 6, 7  # 7 tool results in total.  # 7 - 0 - 1 - 2",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 30.803,
+   "cache_n": 13248,
+   "wall_s": 0.925,
+   "text": "docs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  // 5 results still present.  // 7 results in total.  // 2 results cleared.  // 0 results skipped.  // 0 results failed.  // 0 results timed out.  // 0 results cancelled.  // ",
+   "pattern": "clear_4",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 5043,
+   "prompt_ms": 1360.052,
+   "cache_n": 8206,
+   "wall_s": 2.212,
+   "text": "docs/backend/AOCL.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  # cleared tool results: 0, 1, 2, 3, 5, 6, 7  # 7 tool results in total.  # 7 - 0 - 1 - 2",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 30.762,
+   "cache_n": 13248,
+   "wall_s": 0.927,
+   "text": "docs/backend/CUDA-FEDORA.md\ndocs/backend/ET.md\ndocs/backend/VirtGPU/configuration.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND.  // 5 results still present.  // 7 results in total.  // 2 results cleared.  // 0 results skipped.  // 0 results failed.  // 0 results timed out.  // 0 results cancelled.  // ",
+   "pattern": "clear_4",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/OPENCL.md"
+   ]
+  },
+  {
+   "prompt_n": 1494,
+   "prompt_ms": 452.553,
+   "cache_n": 13579,
+   "wall_s": 1.333,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 7: read docs/backend/VirtGPU.md\nEND.  ```bash\n",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 28.494,
+   "cache_n": 15072,
+   "wall_s": 0.926,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU.md\nEND.  ```bash\n",
+   "pattern": "clear_6",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1494,
+   "prompt_ms": 450.021,
+   "cache_n": 13579,
+   "wall_s": 1.331,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 7: read docs/backend/VirtGPU.md\nEND.  ```bash\n",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 29.085,
+   "cache_n": 15072,
+   "wall_s": 0.926,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/AOCL.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/ET.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/VirtGPU/configuration.md\ntool result 6: read docs/backend/VirtGPU.md\nEND.  ```bash\n",
+   "pattern": "clear_6",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/AOCL.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/ET.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/configuration.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/VirtGPU/development.md"
+   ]
+  },
+  {
+   "prompt_n": 9420,
+   "prompt_ms": 2211.856,
+   "cache_n": 1601,
+   "wall_s": 3.033,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND. \n```python\ndef list_tool_results():\n    tool_results = [\n        \"docs/android.md\",\n        \"docs/backend/CUDA-FEDORA.md\",\n        \"docs/backend/OPENCL.md\",\n        \"docs/backend/VirtGPU/development.md\",\n        \"docs/backend/VirtGPU",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 33.13,
+   "cache_n": 11020,
+   "wall_s": 0.93,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/CUDA-FEDORA.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/CUDA-FEDORA.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/OPENCL.md\ntool result 6: read docs/backend/OPENCL.md\ntool result",
+   "pattern": "clear_1_3_5",
+   "round": 0,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 9420,
+   "prompt_ms": 2212.091,
+   "cache_n": 1601,
+   "wall_s": 3.034,
+   "text": "docs/android.md\ndocs/backend/CUDA-FEDORA.md\ndocs/backend/OPENCL.md\ndocs/backend/VirtGPU/development.md\ndocs/backend/VirtGPU.md\nEND. \n```python\ndef list_tool_results():\n    tool_results = [\n        \"docs/android.md\",\n        \"docs/backend/CUDA-FEDORA.md\",\n        \"docs/backend/OPENCL.md\",\n        \"docs/backend/VirtGPU/development.md\",\n        \"docs/backend/VirtGPU",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 0,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  },
+  {
+   "prompt_n": 1,
+   "prompt_ms": 33.072,
+   "cache_n": 11020,
+   "wall_s": 0.927,
+   "text": "tool result 0: read docs/android.md\ntool result 1: read docs/backend/CUDA-FEDORA.md\ntool result 2: read docs/backend/CUDA-FEDORA.md\ntool result 3: read docs/backend/CUDA-FEDORA.md\ntool result 4: read docs/backend/OPENCL.md\ntool result 5: read docs/backend/OPENCL.md\ntool result 6: read docs/backend/OPENCL.md\ntool result",
+   "pattern": "clear_1_3_5",
+   "round": 1,
+   "reuse": 256,
+   "expected": [
+    "docs/android.md",
+    "docs/backend/CUDA-FEDORA.md",
+    "docs/backend/OPENCL.md",
+    "docs/backend/VirtGPU/development.md",
+    "docs/backend/VirtGPU.md"
+   ],
+   "cleared": [
+    "docs/backend/AOCL.md",
+    "docs/backend/ET.md",
+    "docs/backend/VirtGPU/configuration.md"
+   ]
+  }
+ ]
+}
